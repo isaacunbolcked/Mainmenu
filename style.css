@@ -1,0 +1,37 @@
+body {
+background: #171717;
+color: white;
+font-family: Arial, sans-serif;
+text-align: center;
+margin: 0;
+padding: 30px;
+}
+
+h1 {
+color: #00bfff;
+}
+
+.games {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 15px;
+margin-top: 40px;
+}
+
+.games a {
+background: #292929;
+color: white;
+text-decoration: none;
+padding: 20px 35px;
+border-radius: 8px;
+}
+
+.games a:hover {
+background: #008cff;
+}
+
+footer {
+margin-top: 60px;
+color: #777;
+}
